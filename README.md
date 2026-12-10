@@ -26,11 +26,16 @@ You need Node.js.
 git clone https://github.com/Re-Avadhut/ResQNet-Dashboard.git
 cd ResQNet-Dashboard
 npm install
+cp .env.example .env
 npx prisma generate
+npm run db:push
+npm run db:seed
 npm run dev
 ```
 
 Open http://localhost:3000.
+
+The last two setup commands create a local database with demo accounts. The demo password is shown on the login page and is for local testing only.
 
 To receive reports from ESP32 hardware, set `RESQNET_GATEWAY_TOKEN` before starting and follow the [gateway guide](docs/gateway-ingestion.md).
 

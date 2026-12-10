@@ -32,6 +32,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -52,3 +53,6 @@ prompt
 server.log
 # Skills directory
 /skills/
+# local SQLite database (create it with npm run db:push and npm run db:seed)
+db/*.db
+db/*.db-journal
